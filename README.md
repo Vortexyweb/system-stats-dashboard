@@ -1,79 +1,72 @@
-# 📊 System Stats Dashboard
+# 🎯 System Stats Dashboard | Painel de Monitoramento do Sistema
 
 [![Node.js](https://img.shields.io/badge/Node.js-v18+-green?logo=node.js)](https://nodejs.org)
 [![Express](https://img.shields.io/badge/Express-v4.18+-00b0ff?logo=express)](https://expressjs.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> 📈 Real-time system monitoring dashboard with CPU, RAM, and disk stats via WebSocket.
+## 🚀 O que é o System Stats Dashboard?
+Um painel de monitoramento em tempo real que exibe o uso de CPU, consumo de memória, espaço em disco e informações de rede. As atualizações acontecem a cada 2 segundos via conexões WebSocket, oferecendo feedback instantâneo.
 
-## 📋 Description
+## ⚡ Funcionalidades Principais
+- **Monitoramento de CPU** — Uso da CPU em tempo real com gráfico de histórico
+- **Estatísticas de Memória** — Uso de RAM com detalhamento de total/usado/livre
+- **Uso de Disco** — Monitoramento do espaço em disco principal
+- **Informações de Rede** — Exibição de interfaces de rede e IPs
+- **Gráficos ao Vivo** — Visualização do histórico de CPU nos últimos 60 segundos
+- **WebSocket** — Atualizações instantâneas sem necessidade de recarregar a página
+- **Interface Bonita** — Design moderno com gradiente e efeito glassmorphism
 
-A beautiful, real-time system monitoring dashboard that displays CPU usage, memory consumption, disk space, and network information. Updates live every 2 seconds using WebSocket connections for instant feedback.
+## 🛠️ Tecnologias Utilizadas
+- **Node.js** — Ambiente de execução
+- [Express](https://expressjs.com/) — Framework web
+- [WebSocket](https://github.com/websockets/ws) — Comunicação em tempo real
+- [System Information](https://github.com/sebhildebrandt/systeminformation) — Métricas do sistema
 
-## ✨ Features
+## 📦 Como Usar
 
-- 🖥️ **CPU Monitoring** - Real-time CPU usage with history chart
-- 🧠 **Memory Stats** - RAM usage with total/used/free breakdown
-- 💾 **Disk Usage** - Primary disk space monitoring
-- 🌐 **Network Info** - Display network interfaces and IPs
-- 📈 **Live Charts** - 60-second CPU history visualization
-- ⚡ **WebSocket** - Instant updates without page refresh
-- 🎨 **Beautiful UI** - Modern gradient design with glassmorphism
+1. Execute `npm start` para iniciar o servidor
+2. Abra o navegador e acesse `http://localhost:3001`
+3. Acompanhe as estatísticas do sistema sendo atualizadas a cada 2 segundos
 
-## 🛠️ Technologies
+## 🔧 Como Instalar e Rodar Localmente
 
-- Node.js
-- [Express](https://expressjs.com/) - Web framework
-- [WebSocket](https://github.com/websockets/ws) - Real-time communication
-- [System Information](https://github.com/sebhildebrandt/systeminformation) - System metrics
-
-## 📥 Installation
-
+1. Clone o repositório:
 ```bash
-# Clone the repository
 git clone https://github.com/yourusername/system-stats-dashboard.git
+```
 
-# Navigate to the project
+2. Navegue até o projeto e instale as dependências:
+```bash
 cd system-stats-dashboard
-
-# Install dependencies
 npm install
+```
 
-# Start the server
+3. Inicie o servidor:
+```bash
 npm start
 ```
 
-## 🚀 Usage
-
-1. Run `npm start` to start the server
-2. Open your browser and navigate to `http://localhost:3001`
-3. Watch real-time system stats update every 2 seconds
-
-## 📁 Project Structure
+## 📁 Estrutura do Projeto
 
 ```
 system-stats-dashboard/
-├── server.js           # Express server with WebSocket
+├── server.js           # Servidor Express com WebSocket
 ├── public/
-│   └── index.html      # Dashboard UI
-├── package.json        # Dependencies
-├── LICENSE             # MIT License
-└── README.md           # This file
+│   └── index.html      # Interface do painel
+├── package.json        # Dependências
+├── LICENSE             # Licença MIT
+└── README.md           # Este arquivo
 ```
 
-## 📊 API Endpoints
+## 📊 Endpoints da API
 
-- `GET /api/stats` - Get current system statistics
-- `GET /api/history` - Get stats history (last 60 readings)
+- `GET /api/stats` — Obtém as estatísticas atuais do sistema
+- `GET /api/history` — Obtém o histórico de estatísticas (últimas 60 leituras)
 
-## 📄 License
+## 👤 Autor
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+[Nyox](https://github.com/yourusername) — Desenvolvedor apaixonado por ferramentas de produtividade para desenvolvedores.
 
-## 🤝 Contributing
+## 📄 Licença
 
-Contributions are welcome! Feel free to open an issue or submit a pull request.
-
----
-
-Made with ❤️ by [Nyox](https://github.com/yourusername)
+Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
