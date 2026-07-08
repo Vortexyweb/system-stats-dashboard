@@ -1,0 +1,18 @@
+{
+  "name": "system-stats-dashboard",
+  "version": "1.0.0",
+  "description": "Real-time system stats dashboard with WebSocket updates",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["system-stats", "dashboard", "real-time", "websocket"],
+  "author": "Nyox",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "systeminformation": "^5.21.0",
+    "chalk": "^4.1.2"
+  }
+}
